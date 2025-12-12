@@ -1,0 +1,157 @@
+body {
+    font-family: sans-serif;
+    background-color: #A07C44;
+    font-size: 16px;
+    text-align: center;
+    
+
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    
+    
+}
+.a1{
+    position: absolute;
+    top: 75px;
+    left: 40px;
+    border: 3px solid #C0AD6A;
+    border-radius: 5px;
+    
+}
+ .pugs{
+ 
+ display: flex;
+ justify-content: space-around;
+ /* Rectangle 2 */
+
+position: absolute;
+width: 100%;
+height: 135px;
+
+background: #FFFFFF;
+
+
+ }
+ h1{
+    /* pugs */
+
+
+width: 218px;
+height: 148px;
+
+font-family: 'Inter';
+font-style: italic;
+font-weight: 900;
+font-size: 64px;
+line-height: 77px;
+
+color: #805D24;
+
+
+ }
+
+
+ header a {
+    color: rgb(255, 255, 255);
+    background-color: #C0AD6A;
+    text-decoration: none;
+    border: 1px solid #C09F6A;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 5px;
+    margin: 10px;
+    height: 45px;
+    text-align: center;
+    
+}
+
+
+.mops{
+    position: absolute;
+    top: 250px;
+    font-size: 25px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20px;
+    background-color: #E6D6A0
+}
+
+
+h2{
+
+    position: absolute;
+    top: 170px;
+    background-color: #E6D6A0;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.doglad{
+    position: absolute;
+    top: 500px;
+}
+
+.ld{
+    position: absolute;
+    top: 580px;
+    font-size: 25px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20px;
+    background-color: #E6D6A0;
+}
+
+.tumofiy{
+    position: absolute;
+    top: 870px;
+} 
+
+.porodi{
+    position: absolute;
+    top: 950px;
+    font-size: 25px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20px;
+    background-color: #E6D6A0;
+}
+
+.ppp{
+    position: absolute;
+    top: 1255px;
+    left: 30px;
+
+}
+
+.rrr{
+    position: absolute;
+    top: 1255px;
+    left: 265px;
+}
+
+.ttt{
+    position: absolute;
+    top: 1455px;
+    left: 220px;
+}
+
+
+
+
+
+
+
+
+
+ 
